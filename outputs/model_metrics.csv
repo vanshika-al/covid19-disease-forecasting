@@ -1,0 +1,4 @@
+Model,MAE,RMSE,MAPE (%),R-squared
+ARIMA,169206.7,192281.5,306.9,-3.0459
+Random Forest,19924.0,27115.3,18.09,0.9195
+Gradient Boosting,19824.5,25446.8,18.67,0.9291
